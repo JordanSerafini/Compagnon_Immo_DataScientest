@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+**/venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (trop volumineux pour GitHub)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.h5
+*.hdf5
+*.zip
+
+# Model files
+*.pkl
+*.joblib
+*.model
+
+# CatBoost training logs
+**/catboost_info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Claude Code
+.claude/
+.playwright-mcp/
+
+# Symlinks locaux
+annexes_jordan/immo_vis
+
+# Scripts utilitaires rerun (pas pour le rendu)
+rerun_*.sh
+rerun_*.log
+rerun_*.md
+launch_rerun.sh
+update_nb06_recap.py
+
+# Docs oral et explications (pas pour le rendu)
+Oral/
+explications_notebooks/
+explications_streamlit/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+*.egg

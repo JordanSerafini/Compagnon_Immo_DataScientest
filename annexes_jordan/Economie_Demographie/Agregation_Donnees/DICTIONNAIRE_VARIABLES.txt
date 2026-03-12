@@ -1,0 +1,45 @@
+
+============================================================
+DICTIONNAIRE DES VARIABLES - ÉCONOMIE & DÉMOGRAPHIE
+============================================================
+
+FICHIER : features_eco_demo_COMMUNE.csv
+CLÉ DE JOINTURE : code_commune (5 caractères, ex: 01001, 75056)
+
+FICHIER : features_eco_demo_DEPARTEMENT.csv  
+CLÉ DE JOINTURE : code_dept (2-3 caractères, ex: 01, 75, 2A)
+
+------------------------------------------------------------
+VARIABLES DISPONIBLES :
+------------------------------------------------------------
+
+IDENTIFIANTS :
+  - code_commune    : Code INSEE commune (5 car.)
+  - code_dept       : Code département (2-3 car.)
+
+DÉMOGRAPHIE :
+  - pop_commune     : Population de la commune (nb personnes)
+  - pop_departement : Population du département
+  - nb_menages      : Nombre de ménages fiscaux
+
+ÉCONOMIE - REVENUS :
+  - revenu_median   : Revenu disponible médian (€/an)
+  - taux_pauvrete   : Taux de pauvreté à 60% du revenu médian (%)
+
+ÉCONOMIE - EMPLOI :
+  - taux_chomage    : Taux de chômage départemental (%)
+  - nb_etablissements : Nombre d'établissements (dept)
+  - nb_creations_entreprises : Créations d'entreprises (dept)
+
+INDICATEURS DÉRIVÉS :
+  - densite_etablissements : Établissements pour 1000 hab.
+  - dynamisme_entrepreneurial : Créations pour 1000 hab.
+
+CONTEXTE NATIONAL :
+  - inflation_nationale : Taux d'inflation annuel (%)
+  - ipc_national : Indice des prix à la consommation
+
+------------------------------------------------------------
+ANNÉE DE RÉFÉRENCE : 2021
+SOURCE : INSEE (API pynsee) + FILOSOFI 2021
+------------------------------------------------------------
